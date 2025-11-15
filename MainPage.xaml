@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="CadastroEventos.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Cadastro de Eventos">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <Label Text="Cadastro de Eventos" 
+                   FontSize="20" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Nome do Evento"/>
+            <Entry x:Name="txtNome" 
+                   Placeholder="Digite o nome do evento"/>
+
+            <Label Text="Data de Inicio"/>
+            <DatePicker x:Name="dtInicio"/>
+
+            <Label Text="Data de Termino"/>
+            <DatePicker x:Name="dtTermino"/>
+
+            <Label Text="Numero de Participantes"/>
+            <Entry x:Name="txtParticipantes" 
+                   Placeholder="Numero de participantes"
+                   Keyboard="Numeric"/>
+
+            <Label Text="Local do Evento"/>
+            <Entry x:Name="txtLocal" 
+                   Placeholder="Local do evento"/>
+
+            <Label Text="Custo por Participante (R$)"/>
+            <Entry x:Name="txtCusto" 
+                   Placeholder="0.00"
+                   Keyboard="Numeric"/>
+
+            <Button Text="Cadastrar Evento" 
+                    Clicked="Button_Clicked"
+                    BackgroundColor="Blue"
+                    TextColor="White"
+                    Margin="0,20,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
